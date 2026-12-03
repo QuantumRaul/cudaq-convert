@@ -9,7 +9,7 @@ By participating in this project you agree to abide by our
 
 ## Reporting bugs and requesting features
 
-Use [GitHub Issues](https://github.com/cudaq-community/cudaq-convert/issues).
+Use [GitHub Issues](https://github.com/QuantumRaul/cudaq-convert/issues).
 For a bug, please include a minimal OpenQASM/Qiskit snippet that reproduces the
 problem, the expected CUDA-Q behavior, and what you got instead. For security
 issues, **do not** open a public issue — follow [SECURITY.md](SECURITY.md).
